@@ -1,6 +1,6 @@
 # VentureFlow
 
-[Open the live demo](https://ventureflow-badalpatel.netlify.app/)
+[Open the live demo](https://ventureflow-jayprajapati.netlify.app/)
 
 Browse founder funding requests, filter by funding type and publish an ask with a live card preview.
 
