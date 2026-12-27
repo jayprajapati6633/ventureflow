@@ -1,5 +1,7 @@
 # VentureFlow
 
+[Open the live demo](https://ventureflow-badalpatel.netlify.app/)
+
 Browse founder funding requests, filter by funding type and publish an ask with a live card preview.
 
 ## Run locally
